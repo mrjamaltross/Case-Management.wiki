@@ -1,1 +1,1 @@
-Welcome to the Case-Management wiki!
+Case management should serve the man, not the bed.
